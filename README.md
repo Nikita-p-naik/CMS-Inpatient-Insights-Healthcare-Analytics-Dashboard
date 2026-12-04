@@ -2,8 +2,6 @@
 
 A four-page **Power BI** dashboard analysing US Medicare inpatient hospital data from CMS: 2,906 hospitals, 540 DRG (Diagnosis Related Group) services and 4.95M discharges. It uses a star-schema data model and DAX measures that weight averages by discharge volume.
 
-![Dashboard](dashboard_screenshot.png)
-
 ## Business questions
 
 1. How much do hospitals charge compared with what Medicare actually pays?
