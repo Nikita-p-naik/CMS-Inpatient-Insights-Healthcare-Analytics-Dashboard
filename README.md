@@ -2,6 +2,8 @@
 
 A four-page **Power BI** dashboard analysing US Medicare inpatient hospital data from CMS: 2,906 hospitals, 540 DRG (Diagnosis Related Group) services and 4.95M discharges. It uses a star-schema data model and DAX measures that weight averages by discharge volume.
 
+
+
 ## Business questions
 
 1. How much do hospitals charge compared with what Medicare actually pays?
@@ -62,7 +64,7 @@ Relationships: `Fact` to `Dim_Provider` on provider CCN, `Fact` to `Dim_DRG` on 
 ## Dataset
 
 - **Medicare Inpatient Hospitals by Provider and Service**, CMS (data.cms.gov): https://data.cms.gov/provider-summary-by-type-of-service/medicare-inpatient-hospitals/medicare-inpatient-hospitals-by-provider-and-service
-- Data year: [ADD YEAR]
+- Data year: 2024 (file `MUP_INP_RY26_P03_V10_DY24_PrvSvc`, CMS release year 2026)
 - 145,879 hospital-DRG records, 2,906 hospitals, 540 DRGs, 51 states and districts. All amounts are in US dollars.
 
 **Data notes**
